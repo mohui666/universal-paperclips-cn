@@ -181,7 +181,7 @@ Paperclips.game.onRender([
     () => displayMessage("《河之歌》由通托的扩展头带乐队创作，经马尔科姆·塞西尔许可使用"),
     incrementMilestone
   ]))),
-  endTimerLevel(6, 800, milestoneIs(18, chain([
+  endTimerLevel(6, 900, milestoneIs(19, chain([
     () => displayMessage("© 2017 人人屋游戏"),
     incrementMilestone
   ])))

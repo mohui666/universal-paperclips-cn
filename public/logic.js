@@ -733,7 +733,7 @@ function incrementMilestone() {
 
 function incrementEndTimer(timer) {
   return function () {
-    window['timer' + timer.toString()]++;
+    window['endTimer' + timer.toString()]++;
   }
 }
 
